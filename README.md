@@ -32,7 +32,7 @@
 
 ## Introduction
 
-**ORGWorld** tests whether an AI agent can carry out a full day of organizational work correctly without supervision. It contains **56 simulated workdays** at one company. Each runs from 09:00 to 18:00 across **9 business systems**, a **29-document handbook**, and **15 simulated colleagues**, while new requests arrive, records change, and colleagues respond to what the agent does.
+**ORGWorld** tests whether an AI agent can carry out a full day of organizational work correctly without supervision. It contains **56 simulated workdays**, each at a company with the same organizational setup. Each runs from 09:00 to 18:00 across **9 business systems**, a **29-document handbook**, and **15 simulated colleagues**, while new requests arrive, records change, and colleagues respond to what the agent does.
 
 - **Assistance track.** Requests arrive by email, chat, and new records without stating the procedure. The agent has to find it in the handbook and carry it through dependent steps.
 - **Coordination track.** The CEO assigns a cross-department project. The agent dispatches subtasks, follows up when colleagues run late or stay silent, relays results downstream, and reports back. It cannot do any subtask itself.
