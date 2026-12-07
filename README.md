@@ -43,7 +43,7 @@ Work on both tracks arrives on a simulated clock, 351 events across the 56 workd
 
 ## What makes it hard
 
-Failures are mostly unfinished work rather than forbidden actions: of the 818 failed runs, 97.9% miss at least one requirement check. Three kinds of problem recur.
+Of the 818 failed runs, 97.9% leave at least one required piece of work undone. Three kinds of problem recur.
 
 1. **Work nobody mentions.** Some assistance-track work is a row added to a sheet during the day or a due date already in the records, with no reminder from anyone. It makes up 14.8% of the assistance track's requirement checks but 40.8% of the failed ones.
 2. **Colleagues who need chasing.** When a colleague's promised time passes, the agent has to follow up in the thread where it assigned the work; if nobody does, the work is set aside for the day. Of the 507 failed coordination tracks, 315 (62%) first fail on a follow-up.
@@ -102,7 +102,7 @@ The 18 models (ten open-weight, eight available only through APIs) each run once
 | 🏢 **[Environments](https://orgworld.2act.ai/environments/)** | What each of the 56 workdays asks for and how it is scored. |
 | ▶️ **[Replays](https://orgworld.2act.ai/traces/)** | Every run, per environment and model: tool calls, reasoning and the moment each check is met. |
 | 🎮 **[Try a workday](https://orgworld.2act.ai/play/)** | Be the agent from 9 a.m. to 6 p.m., scored with the same checks and set beside the 18 models on that same day. |
-| ✍️ **[Blog](https://orgworld.2act.ai/blog/)** | [Results in detail](https://orgworld.2act.ai/blog/results-in-detail/) (per-track results, violations, scoring and quality control) and [where GPT-6.2 Astra falls behind Claude Fable 5.2](https://orgworld.2act.ai/blog/fable-5-2-vs-gpt-6-2-astra/), case by case. |
+| ✍️ **[Blog](https://orgworld.2act.ai/blog/)** | [Results in detail](https://orgworld.2act.ai/blog/results-in-detail/): per-track results, violations, scoring and quality control. |
 
 ## Release status
 
