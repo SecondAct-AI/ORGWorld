@@ -1,14 +1,12 @@
 <div align="center">
 
-# ORGWorld
+# <img src="assets/orgworld-logo.png" alt="" width="44" align="center" /> ORGWorld
 
 **Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments**
 
 [🌐 Website](https://orgworld.2act.ai) •
 [📄 Paper](https://arxiv.org/abs/2612.04464) •
 [🤗 Hugging Face](https://huggingface.co/papers/2612.04464) •
-[𝕏 @SecondAct_AI](https://x.com/SecondAct_AI) •
-[🏢 2Act](https://2act.ai) •
 [✉️ Contact](mailto:orgworld@2act.ai)
 
 <a href="https://orgworld.2act.ai">
