@@ -8,6 +8,8 @@
 
 **Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments**
 
+*下半场的智能，是组织智能（Organizational Intelligence）：Agent 能不能像同事一样，在公司里把事办成？*
+
 <a href="https://arxiv.org/abs/2612.04464"><img src="https://img.shields.io/badge/arXiv-2612.04464-b31b1b?style=flat&logo=arxiv&logoColor=white" alt="arXiv 2612.04464" /></a>
 <a href="https://orgworld.2act.ai/zh/"><img src="https://img.shields.io/badge/%E7%BD%91%E7%AB%99-orgworld.2act.ai-2f6f4f?style=flat&logo=googlechrome&logoColor=white" alt="网站：orgworld.2act.ai" /></a>
 <a href="https://huggingface.co/papers/2612.04464"><img src="https://img.shields.io/badge/Hugging%20Face-%E8%AE%BA%E6%96%87%E9%A1%B5-ffcc4d?style=flat&logo=huggingface&logoColor=black" alt="Hugging Face 论文页" /></a>
@@ -33,6 +35,8 @@
 > — ORGWorld 想回答的问题
 
 ## 概览
+
+**组织智能**，是 Agent 在一家公司里把事办成的能力：没人交代，也能发现该做什么；情况一变，马上重排先后；什么时候动手、什么时候等、什么时候去催，心里有数；几件事同时推进，一件不落。ORGWorld 通过让 Agent 在一家公司里连续进行一整天的工作来衡量这一点。
 
 在公司里，同事发来消息，客户来信，表格里多出新的一行，活一整天都在冒出来；有的活没人提醒，有的要等别人先交付，有的要催了才动。
 

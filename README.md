@@ -8,6 +8,8 @@
 
 **Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments**
 
+*The second act of intelligence is Organizational Intelligence: can an agent get things done like a coworker inside a company?*
+
 <a href="https://arxiv.org/abs/2612.04464"><img src="https://img.shields.io/badge/arXiv-2612.04464-b31b1b?style=flat&logo=arxiv&logoColor=white" alt="arXiv 2612.04464" /></a>
 <a href="https://orgworld.2act.ai"><img src="https://img.shields.io/badge/Website-orgworld.2act.ai-2f6f4f?style=flat&logo=googlechrome&logoColor=white" alt="Website: orgworld.2act.ai" /></a>
 <a href="https://huggingface.co/papers/2612.04464"><img src="https://img.shields.io/badge/Hugging%20Face-Paper-ffcc4d?style=flat&logo=huggingface&logoColor=black" alt="Hugging Face paper page" /></a>
@@ -33,6 +35,8 @@
 > — the question ORGWorld sets out to answer
 
 ## Overview
+
+**Organizational Intelligence** is an agent's ability to get things done inside a company: spotting what needs doing when nobody asks, reshuffling the moment things change, knowing when to act, when to wait and when to chase, and keeping every plate spinning without dropping one. ORGWorld measures this by having an agent work a full, continuous day inside a company.
 
 In a company, a colleague sends a message, a customer writes in, a new row appears in a sheet, and work keeps arriving all day. Some of it nobody mentions, some waits on someone else's delivery, and some moves only when chased.
 
