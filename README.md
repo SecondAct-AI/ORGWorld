@@ -1,5 +1,7 @@
 <div align="center">
 
+**English** | [简体中文](README.zh-CN.md)
+
 <img src="assets/orgworld-logo.png" alt="ORGWorld logo" width="84" />
 
 <h1>ORGWorld</h1>
@@ -10,7 +12,7 @@
 <a href="https://orgworld.2act.ai"><img src="https://img.shields.io/badge/Website-orgworld.2act.ai-2f6f4f?style=flat&logo=googlechrome&logoColor=white" alt="Website: orgworld.2act.ai" /></a>
 <a href="https://huggingface.co/papers/2612.04464"><img src="https://img.shields.io/badge/Hugging%20Face-Paper-ffcc4d?style=flat&logo=huggingface&logoColor=black" alt="Hugging Face paper page" /></a>
 <a href="https://x.com/SecondAct_AI"><img src="https://img.shields.io/badge/X-%40SecondAct__AI-000000?style=flat&logo=x&logoColor=white" alt="X: @SecondAct_AI" /></a>
-<a href="#release-status"><img src="https://img.shields.io/badge/Code%20%26%20data-coming%20soon-8a8f98?style=flat" alt="Code and data: coming soon" /></a>
+<a href="#release-status"><img src="https://img.shields.io/badge/Environments-6%20public-1f6feb?style=flat" alt="Environments: 6 public" /></a>
 
 <a href="#overview">Overview</a> ·
 <a href="#what-makes-it-hard">What makes it hard</a> ·
@@ -32,7 +34,7 @@
 
 ## Overview
 
-Many benchmarks spell out every task up front. Real companies don't run that way: a colleague sends a message, a customer writes in, a new row appears in a sheet, and work keeps arriving all day.
+In a company, a colleague sends a message, a customer writes in, a new row appears in a sheet, and work keeps arriving all day. Some of it nobody mentions, some waits on someone else's delivery, and some moves only when chased.
 
 **ORGWorld** is a simulated company: a CEO and seven departments, **15 colleagues** in all. The work lives in **9 business systems**, the procedures in **29 handbook documents**. The agent works there from 9 a.m. to 6 p.m. All **56 workdays** take place in this company; each brings its own requests, records, project and colleague behavior. Each workday has two tracks:
 
@@ -94,19 +96,28 @@ The 18 models (ten open-weight, eight available only through APIs) each run once
 
 ## Explore on the website
 
-[**orgworld.2act.ai**](https://orgworld.2act.ai) has everything that is not in this repository yet:
-
 | Page | What's there |
 | :-- | :-- |
 | 📊 **[Results](https://orgworld.2act.ai/#results)** | Pass rate versus cost, the full results table, and where agents fail. |
-| 🏢 **[Environments](https://orgworld.2act.ai/environments/)** | What each of the 56 workdays asks for and how it is scored. |
-| ▶️ **[Replays](https://orgworld.2act.ai/traces/)** | Every run, per environment and model: tool calls, reasoning and the moment each check is met. |
-| 🎮 **[Try a workday](https://orgworld.2act.ai/play/)** | Be the agent from 9 a.m. to 6 p.m., scored with the same checks and set beside the 18 models on that same day. |
+| 🏢 **[Environments](https://orgworld.2act.ai/environments/)** | The six public workdays: what each day asks for and how it is scored. |
+| ▶️ **[Replays](https://orgworld.2act.ai/traces/)** | All 18 models on each public workday: tool calls, reasoning and the moment each check is met. |
+| 🎮 **[Try a workday](https://orgworld.2act.ai/play/)** | Pick one of the six workdays and be the agent from 9 a.m. to 6 p.m., scored with the same checks and set beside the 18 models on that same day. |
 | ✍️ **[Blog](https://orgworld.2act.ai/blog/)** | [Results in detail](https://orgworld.2act.ai/blog/results-in-detail/): per-track results, violations, scoring and quality control. |
 
 ## Release status
 
-The code and data are **not released yet**. The full environment set, the handbook and the evaluation harness are coming to this repository; watch it to be notified. Until then, the [website](https://orgworld.2act.ai) has the full results, the run replays and a playable workday, and the [paper](https://arxiv.org/abs/2612.04464) has the complete method.
+**Six of the 56 workdays are public** on the website. Each environment page has the day's system prompt and opening message, the starting data, the company handbook, the timeline of events, the checklist, the reference steps and replays of all 18 models. All six can also be played on the [try-a-workday page](https://orgworld.2act.ai/play/).
+
+| Environment | Company | The workday |
+| :-: | :-- | :-- |
+| [103](https://orgworld.2act.ai/environments/103/) | Highland Anchor Ventures | A customer on the way out |
+| [105](https://orgworld.2act.ai/environments/105/) | Kestrel Lantern Associates | An IT incident day |
+| [116](https://orgworld.2act.ai/environments/116/) | Marlow Windrow Ventures | A standing desk with no vendor |
+| [118](https://orgworld.2act.ai/environments/118/) | Clearwater Harbor Group | After the money is spent |
+| [132](https://orgworld.2act.ai/environments/132/) | Stonebridge Beacon Co. | Two accounts on credit hold |
+| [138](https://orgworld.2act.ai/environments/138/) | Ironbridge Orchard Co. | Checking who is asking |
+
+The other 50 workdays and the evaluation code will be released in this repository later; watch it to be notified. The [paper](https://arxiv.org/abs/2612.04464) describes the full method.
 
 ## Citation
 
