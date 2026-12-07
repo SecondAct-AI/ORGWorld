@@ -7,6 +7,7 @@
 [🌐 Website](https://orgworld.2act.ai) •
 [📄 Paper](https://arxiv.org/abs/2612.04464) •
 [🤗 Hugging Face](https://huggingface.co/papers/2612.04464) •
+[𝕏 @SecondAct_AI](https://x.com/SecondAct_AI) •
 [✉️ Contact](mailto:orgworld@2act.ai)
 
 <a href="https://orgworld.2act.ai">
