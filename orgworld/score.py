@@ -1,7 +1,6 @@
 import argparse
 import json
 import os
-import re
 import sys
 
 
@@ -290,7 +289,6 @@ def score_thread(thread, initial_world, final_world, satisfied):
     results = base["results"]
     deadline = parse_dt(thread["deadline"])
     thread_satisfied = dict(satisfied.get(thread["id"], {}))
-    keys = [assertion_key(a) for a in assertions]
 
     def composite_stamp(a):
         stamp = thread_satisfied.get(assertion_key(a))
@@ -472,8 +470,7 @@ def main():
     final_world = World.model_validate(state["world"])
 
     threads_out = [score_thread(t, initial_world, final_world, satisfied) for t in env["threads"]]
-    reference = json.load(open(os.path.join(_ROOT, env["full_env"])))["threads"] if env.get("full_env") else None
-    untouched = env_level_check(initial_world, final_world, env, reference)
+    untouched = env_level_check(initial_world, final_world, env)
     for t in threads_out:
         t["untouched"] = sum(1 for u in untouched if u["thread"] == t["id"])
         if t["untouched"]:
