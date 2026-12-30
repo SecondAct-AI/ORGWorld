@@ -20,8 +20,8 @@ from pathlib import Path
 REPO_ROOT = Path(__file__).resolve().parents[1]
 VERSION = (REPO_ROOT / "VERSION").read_text().strip()
 # Limits are safety nets: a comparable score needs a run that reaches the end of the simulated workday.
-MAX_CALLS = 3000
-MAX_MINUTES = 480
+MAX_CALLS = 2000
+MAX_MINUTES = 120
 MAX_IDLE_TURNS = 3
 REQUEST_TIMEOUT = 600
 
