@@ -20,3 +20,24 @@ authors:
   - {family-names: Wong, given-names: Derek F.}
 identifiers:
   - {type: other, value: "arXiv:2612.04464"}
+preferred-citation:
+  type: article
+  title: "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments"
+  authors:
+    - {family-names: Ma, given-names: Yingpeng}
+    - {family-names: Leng, given-names: Yifei}
+    - {family-names: Huang, given-names: Yixin}
+    - {family-names: Chen, given-names: Yurun}
+    - {family-names: Song, given-names: Chiyu}
+    - {family-names: Liu, given-names: Shudong}
+    - {family-names: Zhao, given-names: Jianing}
+    - {family-names: Shi, given-names: Pu}
+    - {family-names: Yang, given-names: Xinyi}
+    - {family-names: Li, given-names: Yafu}
+    - {family-names: Yan, given-names: Jianhao}
+    - {family-names: Luo, given-names: Yun}
+    - {family-names: Kong, given-names: Dehan}
+    - {family-names: Wong, given-names: Derek F.}
+  journal: "arXiv preprint arXiv:2612.04464"
+  year: 2026
+  url: "https://arxiv.org/abs/2612.04464"

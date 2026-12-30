@@ -66,31 +66,6 @@ The 18 models (ten open-weight, eight available only through APIs) each run once
   <a href="https://orgworld.2act.ai/#results"><img src="assets/orgworld-results.png" alt="Full-workday pass rate versus total API cost over 56 workdays for the 18 models, log-scale cost axis. Claude Fable 5.2 is highest at 69.6% for $414.40; no model reaches the high-pass, low-cost corner." width="100%" /></a>
 </p>
 
-| Model | Workday Pass@1 | Assistance track | Coordination track | Cost per workday |
-| :-- | :-: | :-: | :-: | --: |
-| ***Closed-weight models*** | | | | |
-| Claude Fable 5.2 <sub>(high)</sub> | **39/56 (69.6%)** | **41/56 (73.2%)** | **54/56 (96.4%)** | $7.40 |
-| Gemini 4 Carbon <sub>(medium)</sub> | 31/56 (55.4%) | 38/56 (67.9%) | 43/56 (76.8%) | $5.04 |
-| Claude Fable 5.1 <sub>(high)</sub> | 27/56 (48.2%) | 29/56 (51.8%) | 50/56 (89.3%) | $7.31 |
-| GPT-6.2 Astra <sub>(medium)</sub> | 13/56 (23.2%) | 18/56 (32.1%) | 42/56 (75.0%) | $1.72 |
-| Claude Opus 5.5 <sub>(medium)</sub> | 11/56 (19.6%) | 13/56 (23.2%) | 51/56 (91.1%) | $2.20 |
-| GPT-6 Astra <sub>(medium)</sub> | 8/56 (14.3%) | 8/56 (14.3%) | 51/56 (91.1%) | $7.61 |
-| Gemini 3.8 Flash <sub>(medium)</sub> | 2/56 (3.6%) | 5/56 (8.9%) | 10/56 (17.9%) | $1.50 |
-| GPT-6 Sol <sub>(medium)</sub> | 0/56 (0.0%) | 2/56 (3.6%) | 22/56 (39.3%) | $1.83 |
-| ***Open-weight models*** | | | | |
-| Kimi-K3.1-Pro <sub>(max)</sub> | **27/56 (48.2%)** | **29/56 (51.8%)** | **49/56 (87.5%)** | $3.47 |
-| MiMo-V2.6-Pro <sub>(default)</sub> | 7/56 (12.5%) | 18/56 (32.1%) | 20/56 (35.7%) | $0.16 |
-| Qwen3.8-Max <sub>(xhigh)</sub> | 6/56 (10.7%) | 12/56 (21.4%) | 26/56 (46.4%) | $3.02 |
-| GLM-5.3 <sub>(max)</sub> | 5/56 (8.9%) | 15/56 (26.8%) | 14/56 (25.0%) | $3.68 |
-| Kimi-K3 <sub>(max)</sub> | 5/56 (8.9%) | 13/56 (23.2%) | 21/56 (37.5%) | $3.92 |
-| MiniMax-M3.1-Flash <sub>(max)</sub> | 5/56 (8.9%) | 7/56 (12.5%) | 20/56 (35.7%) | $0.25 |
-| DeepSeek-V4.1-Flash-1017 <sub>(high)</sub> | 4/56 (7.1%) | 14/56 (25.0%) | 12/56 (21.4%) | $0.10 |
-| Hy4-preview <sub>(high)</sub> | 0/56 (0.0%) | 6/56 (10.7%) | 6/56 (10.7%) | $0.68 |
-| DeepSeek-V4.1-Flash <sub>(high)</sub> | 0/56 (0.0%) | 5/56 (8.9%) | 9/56 (16.1%) | $0.09 |
-| MiniMax-M3 <sub>(default)</sub> | 0/56 (0.0%) | 0/56 (0.0%) | 1/56 (1.8%) | $0.58 |
-
-<sub>Workdays passed out of 56 (Pass@1), as in Table 3 of the paper; workday Pass@1 is the main metric. Default reasoning effort in parentheses. Within each group, models are ordered by workday Pass@1, then checks passed; the best value of each pass column within each group is in bold. Cost is API cost in US dollars per workday: OpenRouter's actual charges for the seven models called through it, each provider's official prices for the other 11. The <a href="https://orgworld.2act.ai/#tab-main">full table on the website</a> adds checks passed and violations, and keeps growing as new models are released.</sub>
-
 ## Quick start
 
 ```sh
