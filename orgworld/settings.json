@@ -1,0 +1,25 @@
+{
+  "calendar": {
+    "start": "2026-09-03T09:00:00Z",
+    "end": "2026-09-03T18:00:00Z",
+    "business_hours": [
+      "09:00",
+      "18:00"
+    ],
+    "weekend": [
+      "2026-09-05",
+      "2026-09-06"
+    ],
+    "instruction_posted_at": "2026-09-01T09:00:00Z"
+  },
+  "domain_placeholder": "company.example.com",
+  "slack": {
+    "assistant": {
+      "slack_user": "U_ASSISTANT",
+      "username": "assistant",
+      "name": "Company Assistant",
+      "title": "Company AI Assistant",
+      "email_prefix": "assistant"
+    }
+  }
+}
