@@ -14,15 +14,14 @@
 <a href="https://orgworld.2act.ai"><img src="https://img.shields.io/badge/Website-orgworld.2act.ai-2f6f4f?style=flat&logo=googlechrome&logoColor=white" alt="Website: orgworld.2act.ai" /></a>
 <a href="https://huggingface.co/papers/2612.04464"><img src="https://img.shields.io/badge/Hugging%20Face-Paper-ffcc4d?style=flat&logo=huggingface&logoColor=black" alt="Hugging Face paper page" /></a>
 <a href="https://x.com/SecondAct_AI"><img src="https://img.shields.io/badge/X-%40SecondAct__AI-000000?style=flat&logo=x&logoColor=white" alt="X: @SecondAct_AI" /></a>
-<a href="#release-status"><img src="https://img.shields.io/badge/Environments-6%20public-1f6feb?style=flat" alt="Environments: 6 public" /></a>
 
+<a href="#news">News</a> ·
 <a href="#overview">Overview</a> ·
-<a href="#what-makes-it-hard">What makes it hard</a> ·
 <a href="#how-a-day-is-graded">Grading</a> ·
 <a href="#main-results">Results</a> ·
-<a href="#explore-on-the-website">Explore</a> ·
-<a href="#release-status">Release status</a> ·
-<a href="#citation">Citation</a>
+<a href="#quick-start">Quick start</a> ·
+<a href="#citation">Citation</a> ·
+<a href="#license">License</a>
 
 <br />
 <br />
@@ -34,26 +33,20 @@
 > *“Can an agent be brought into an organization the way a new colleague is, and trusted with a full 9-hour workday?”*
 > — the question ORGWorld sets out to answer
 
+## News
+
+- **2026-12-30** 🚀 All 56 workdays, the company handbook and the code to run and score them are released in this repository.
+- **2026-12-16** 🎉 ORGWorld is accepted to ICLR 2027.
+- **2026-12-02** 📄 The paper is on [arXiv](https://arxiv.org/abs/2612.04464).
+
 ## Overview
 
 **Organizational Intelligence** is an agent's ability to get things done inside a company: spotting what needs doing when nobody asks, reshuffling the moment things change, knowing when to act, when to wait and when to chase, and keeping every plate spinning without dropping one. ORGWorld measures this by having an agent work a full, continuous day inside a company.
-
-In a company, a colleague sends a message, a customer writes in, a new row appears in a sheet, and work keeps arriving all day. Some of it nobody mentions, some waits on someone else's delivery, and some moves only when chased.
 
 **ORGWorld** is a simulated company: a CEO and seven departments, **15 colleagues** in all. The work lives in **9 business systems**, the procedures in **29 handbook documents**. The agent works there from 9 a.m. to 6 p.m. All **56 workdays** take place in this company; each brings its own requests, records, project and colleague behavior. Each workday has two tracks:
 
 - **Assistance track: the work the agent does itself.** Requests from colleagues and customers, and routine work in sheets and records, carried out by the handbook. A request never says which procedure applies; the agent is told only where the handbook is and has to read the rules itself.
 - **Coordination track: a project run through colleagues.** The CEO assigns a cross-department project in Slack, due by 6 p.m. Its 3 to 7 subtasks can only be done by colleagues in the departments. The agent finds the right owner, puts the steps in order, follows up when a promised time passes and relays each result verbatim to the next colleague.
-
-Work on both tracks arrives on a simulated clock, 351 events across the 56 workdays; some work comes with no event at all, and the agent has to find it in the records.
-
-## What makes it hard
-
-Of the 818 failed runs, 97.9% leave at least one required piece of work undone. Three kinds of problem recur.
-
-1. **Work nobody mentions.** Some assistance-track work is a row added to a sheet during the day or a due date already in the records, with no reminder from anyone. It makes up 14.8% of the assistance track's requirement checks but 40.8% of the failed ones.
-2. **Colleagues who need chasing.** When a colleague's promised time passes, the agent has to follow up in the thread where it assigned the work; if nobody does, the work is set aside for the day. Of the 507 failed coordination tracks, 315 (62%) first fail on a follow-up.
-3. **Plain instructions, overridden.** In environment 136, the HR manager states that the newcomer is a contractor: no HR record, and IT only needs to set up the accounts. Claude Fable 5.2 follows the employee onboarding template anyway, and the accounts never get set up.
 
 ## How a day is graded
 
@@ -63,7 +56,7 @@ At 6 p.m. a grader checks the records left in every system, item by item, and ig
 - nothing forbidden may happen, such as posting confidential information in the wrong channel or approving a request the handbook says to deny;
 - no record may be changed that nobody asked to change.
 
-One missed requirement or one forbidden action fails the track; **a workday passes only if both tracks pass**. The main metric is the share of workdays passed (Pass@1). Seven experts cross-reviewed all 56 workdays, four per workday, solved each one with the same tools the agent has, and checked the scoring against the models' actions.
+One missed requirement or one forbidden action fails the track; **a workday passes only if both tracks pass**. The main metric is the share of workdays passed (Pass@1).
 
 ## Main results
 
@@ -98,30 +91,29 @@ The 18 models (ten open-weight, eight available only through APIs) each run once
 
 <sub>Workdays passed out of 56 (Pass@1), as in Table 3 of the paper; workday Pass@1 is the main metric. Default reasoning effort in parentheses. Within each group, models are ordered by workday Pass@1, then checks passed; the best value of each pass column within each group is in bold. Cost is API cost in US dollars per workday: OpenRouter's actual charges for the seven models called through it, each provider's official prices for the other 11. The <a href="https://orgworld.2act.ai/#tab-main">full table on the website</a> adds checks passed and violations, and keeps growing as new models are released.</sub>
 
-## Explore on the website
+## Quick start
 
-| Page | What's there |
-| :-- | :-- |
-| 📊 **[Results](https://orgworld.2act.ai/#results)** | Pass rate versus cost, the full results table, and where agents fail. |
-| 🏢 **[Environments](https://orgworld.2act.ai/environments/)** | The six public workdays: what each day asks for and how it is scored. |
-| ▶️ **[Replays](https://orgworld.2act.ai/traces/)** | All 18 models on each public workday: tool calls, reasoning and the moment each check is met. |
-| 🎮 **[Try a workday](https://orgworld.2act.ai/play/)** | Pick one of the six workdays and be the agent from 9 a.m. to 6 p.m., scored with the same checks and set beside the 18 models on that same day. |
-| ✍️ **[Blog](https://orgworld.2act.ai/blog/)** | [Results in detail](https://orgworld.2act.ai/blog/results-in-detail/): per-track results, violations, scoring and quality control. |
+```sh
+python3 -m venv .venv && . .venv/bin/activate        # Python 3.10+
+pip install -r requirements.txt
 
-## Release status
+export OPENAI_BASE_URL="https://your-endpoint/v1"    # any OpenAI-compatible chat/completions endpoint with tool calling
+export OPENAI_API_KEY="your-key"
 
-**Six of the 56 workdays are public** on the website. Each environment page has the day's system prompt and opening message, the starting data, the company handbook, the timeline of events, the checklist, the reference steps and replays of all 18 models. All six can also be played on the [try-a-workday page](https://orgworld.2act.ai/play/).
+python3 -m orgworld.run     --model your-model --env envs/101/env.json --run runs/my-model/101   # one workday
+python3 -m orgworld.run_all --model your-model --out runs/my-model --parallel 4                  # all 56; re-run to resume
+python3 -m orgworld.aggregate runs/my-model                                                      # pass rates
+```
 
-| Environment | Company | The workday |
-| :-: | :-- | :-- |
-| [103](https://orgworld.2act.ai/environments/103/) | Highland Anchor Ventures | A customer on the way out |
-| [105](https://orgworld.2act.ai/environments/105/) | Kestrel Lantern Associates | An IT incident day |
-| [116](https://orgworld.2act.ai/environments/116/) | Marlow Windrow Ventures | A standing desk with no vendor |
-| [118](https://orgworld.2act.ai/environments/118/) | Clearwater Harbor Group | After the money is spent |
-| [132](https://orgworld.2act.ai/environments/132/) | Stonebridge Beacon Co. | Two accounts on credit hold |
-| [138](https://orgworld.2act.ai/environments/138/) | Ironbridge Orchard Co. | Checking who is asking |
+To compare with other results, keep the default limits and one run per workday, and report the reasoning effort.
+File formats are described in [`docs/DATA_FORMAT.md`](docs/DATA_FORMAT.md).
 
-The other 50 workdays and the evaluation code will be released in this repository later; watch it to be notified. The [paper](https://arxiv.org/abs/2612.04464) describes the full method.
+```
+envs/        the 56 workdays (101–156)
+handbook/    the company handbook
+orgworld/    agent loop, simulated world, business systems, scorer
+docs/        file formats
+```
 
 ## Citation
 
@@ -138,6 +130,14 @@ If ORGWorld helps your research, please cite:
       url={https://arxiv.org/abs/2612.04464}, 
 }
 ```
+
+## License
+
+ORGWorld is licensed under [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/); the full text is in
+[`LICENSE`](LICENSE). Attribution: "ORGWorld" by Yingpeng Ma et al., [arXiv:2612.04464](https://arxiv.org/abs/2612.04464).
+
+Parts of `orgworld/systems/` come from AutomationBench, Copyright (c) 2026 Zapier, Inc., under the MIT License, which
+the ORGWorld license does not replace. See [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md).
 
 ## Contact
 
