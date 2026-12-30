@@ -95,16 +95,15 @@ docs/        文件格式说明
 如果 ORGWorld 对你的研究有帮助，请引用：
 
 ```bibtex
-@misc{ma2026orgworldbenchmarkingaiagents,
-      title={ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments}, 
-      author={Yingpeng Ma and Yifei Leng and Yixin Huang and Yurun Chen and Chiyu Song and Shudong Liu and Jianing Zhao and Pu Shi and Xinyi Yang and Yafu Li and Jianhao Yan and Yun Luo and Dehan Kong and Derek F. Wong},
-      year={2026},
-      eprint={2612.04464},
-      archivePrefix={arXiv},
-      primaryClass={cs.AI},
-      url={https://arxiv.org/abs/2612.04464}, 
+@article{ma2026orgworld,
+  title={ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments},
+  author={Ma, Yingpeng and Leng, Yifei and Huang, Yixin and Chen, Yurun and Song, Chiyu and Liu, Shudong and Zhao, Jianing and Shi, Pu and Yang, Xinyi and Li, Yafu and Yan, Jianhao and Luo, Yun and Kong, Dehan and Wong, Derek F.},
+  journal={arXiv preprint arXiv:2612.04464},
+  year={2026}
 }
 ```
+
+Ma, Y., Leng, Y., Huang, Y., Chen, Y., Song, C., Liu, S., Zhao, J., Shi, P., Yang, X., Li, Y., Yan, J., Luo, Y., Kong, D., & Wong, D. F. (2026). ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments. *arXiv preprint arXiv:2612.04464*.
 
 ## 许可证
 
